@@ -20,10 +20,11 @@ export default function Footer() {
         <div className="footer-links">
           <h4>Client Services</h4>
           <ul>
-            <li><a href="#">Track Order</a></li>
-            <li><a href="#">Shipping & Returns</a></li>
-            <li><a href="#">Authenticity Guarantee</a></li>
-            <li><a href="#">Contact Us</a></li>
+            {/* Pinalitan ang # ng valid paths */}
+            <li><a href="/">Track Order</a></li>
+            <li><a href="/">Shipping & Returns</a></li>
+            <li><a href="/">Authenticity Guarantee</a></li>
+            <li><a href="/">Contact Us</a></li>
           </ul>
         </div>
 
@@ -42,8 +43,9 @@ export default function Footer() {
       <div className="footer-bottom">
         <p>&copy; 2026 SCENTLUXE PHILIPPINES. ALL RIGHTS RESERVED.</p>
         <div className="footer-legal">
-          <a href="#" style={{color: '#555', textDecoration: 'none', marginRight: '20px'}}>Privacy Policy</a>
-          <a href="#" style={{color: '#555', textDecoration: 'none'}}>Terms of Service</a>
+          {/* Pinalitan ang # ng / */}
+          <a href="/" style={{color: '#555', textDecoration: 'none', marginRight: '20px'}}>Privacy Policy</a>
+          <a href="/" style={{color: '#555', textDecoration: 'none'}}>Terms of Service</a>
         </div>
       </div>
     </footer>
